@@ -1,0 +1,9 @@
+{
+  "name": "Vrtule láz – Docházka",
+  "short_name": "Vrtule láz",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#062a55",
+  "lang": "cs"
+}
