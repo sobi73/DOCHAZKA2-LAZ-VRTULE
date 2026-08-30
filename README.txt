@@ -1,19 +1,40 @@
 VRTULE LÁZ – DOCHÁZKA
-Nová samostatná PWA pro GitHub Pages.
+AKTUÁLNÍ PWA PRO GITHUB PAGES / iPHONE 15 PRO
 
-Nahraj všechny soubory z tohoto ZIPu do kořenového adresáře repozitáře.
-Tato verze má:
-- grafiku podle dodaného návrhu: modrá horní lišta, karty, velká spodní navigace
-- HRÁČI / AKCE / STATISTIKY / TISK / VÍCE
+ÚPRAVY V TÉTO VERZI
+- použito přesně klubové logo dodané v posledním požadavku
+- logo je menší a je přímo v horní modré liště
+- spodní navigační tlačítka jsou větší a dobře ovladatelná na iPhone 15 Pro
 - 15 výchozích hráčů
-- kontakty, přidání, úprava a smazání hráčů
-- tréninky a zápasy
-- docházka: / účast, 0 omluven, – neúčast
-- statistiky s procenty
-- tiskovou tabulku se jmény vlevo a datumy nahoře
+- hráči lze přidávat, upravovat a mazat
+- u hráče je jméno, telefon, e-mail a číslo dresu
+- tréninky i zápasy
+- docházka: U KAŽDÉHO HRÁČE JE JEDNO ROZBALOVACÍ MENU
+    / Účast
+    – Neúčast
+    0 Omluven
+- rychlé hromadné nastavení docházky
+- statistiky
 - tisk jednotlivé akce
-- PDF přes systémový tisk iPhonu
-- zálohu dat
-- PWA offline cache
+- tisk statistické tabulky: jména vlevo, datumy akcí nahoře
+- / = účast, 0 = omluven, – = neúčast
+- tisk / uložení do PDF přes systémový tisk
+- záloha a obnova dat
+- PWA a offline cache
 
-Poznámka: soubor navrh-grafiky.png je přiložen pouze jako reference návrhu a není pro běh aplikace nutný.
+NA GITHUB NAHRAJ VŠECHNY SOUBORY DO KOŘENE REPOZITÁŘE:
+index.html
+style.css
+app.js
+manifest.json
+sw.js
+logo.jpg
+
+Poté GitHub → Settings → Pages → Deploy from branch → main → / (root).
+
+Na iPhonu otevři GitHub Pages adresu v Safari a zvol:
+Sdílet → Přidat na plochu.
+
+POZOR:
+Pokud prohlížeč stále ukazuje starou verzi, je potřeba obnovit GitHub Pages cache
+a aplikaci na iPhonu zavřít/otevřít. Tato verze má nový Service Worker cache klíč.
